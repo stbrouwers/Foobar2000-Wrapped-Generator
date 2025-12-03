@@ -1,0 +1,6 @@
+*.xml
+*.html
+.idea
+input/**
+output/**
+node_modules

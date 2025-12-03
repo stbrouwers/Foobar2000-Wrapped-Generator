@@ -1,0 +1,26 @@
+{
+  "name": "foobar2000-wrapped",
+  "version": "1.0.0",
+  "description": "generate wrapped foobar2000 wrapped from playback statistics and foobar library database",
+  "main": "generate.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stbrouwers/Foobar2000-Wrapped-Generator.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/stbrouwers/Foobar2000-Wrapped-Generator/issues"
+  },
+  "homepage": "https://github.com/stbrouwers/Foobar2000-Wrapped-Generator#readme",
+  "dependencies": {
+    "better-sqlite3": "^12.5.0",
+    "music-metadata": "^11.10.3",
+    "xml2js": "^0.6.2"
+  }
+}
